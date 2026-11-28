@@ -1,0 +1,8 @@
+--- RESULTADOS DE MINIMOS CUADRADOS Y CORRELACION ---
+Sumatorias: n= 5, X= 15.0, Y= 20.0, X2= 55.0, Y2= 90.0, XY= 69.0
+Pendiente (beta1): 0.9000
+Ordenada al origen (beta0): 1.3000
+Modelo obtenido: Y = 1.3000 + 0.9000X
+Coeficiente de Pearson (r): 0.9000
+Coeficiente de Determinacion (r2): 0.8100
+Prediccion para X = 6.0: Y = 6.7000
